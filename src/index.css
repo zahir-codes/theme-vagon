@@ -1,0 +1,160 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+.navbar-nav {
+  font-family: serif;
+}
+.signinbtn {
+  height: 35px;
+}
+.slider {
+  padding-top: 100px;
+  font-size: 70px;
+  line-height: 1;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 30px;
+}
+.para {
+  color: #9395ab;
+}
+.regbtn {
+  height: 50px;
+}
+.image {
+  padding-top: 140px;
+}
+.features {
+  padding-top: 110px;
+}
+.digital {
+  font-size: 32px;
+  color: #000000;
+  font-family: "Nunito", sans-serif;
+}
+.para2 {
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  unicode-bidi: isolate;
+  color: #939393;
+}
+.para4 {
+  padding-left: -5px;
+  color: #939393;
+}
+.para5 {
+  color: #939393;
+}
+.card {
+  font-size: 18px;
+
+  /* font-family: "Nunito", sans-serif; */
+}
+.para6 {
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  unicode-bidi: isolate;
+}
+.paragraph {
+  font-style: italic;
+  color: #000000;
+}
+.about {
+  font-size: 28px;
+  color: #000000;
+  font-family: "Nunito", sans-serif;
+}
+.paragraph2 {
+  font-family: "Nunito", sans-serif;
+  line-height: 1.6;
+  /* background: #ffffff; */
+  overflow-x: hidden;
+  font-size: 16px;
+  color: #939393;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+.member {
+  color: #000000;
+  font-size: 40px;
+  font-family: "Nunito", sans-serif;
+  line-height: 1.6;
+  padding-top: 15px;
+  box-sizing: border-box;
+}
+.paragraph3 {
+  font-size: 38px;
+  color: #000000;
+  text-align: center;
+}
+
+.paragraph4 {
+  font-weight: 500;
+  line-height: 1.5;
+  color: #000000;
+  line-height: 1.2;
+  font-size: 25px;
+}
+.card2 {
+  /* margin-left: 2px; */
+  unicode-bidi: isolate;
+}
+.contact{
+  padding-top: 45px;
+  font-family: "Nunito", sans-serif;
+    color: #000000;
+}
+.phone{
+  text-decoration: none;
+}
+.icon{
+    font-weight: 400;
+    line-height: 2.5  ;
+    color: #000000 !important;
+}
+.area{
+  height: 100px;
+}
+.foot{
+    font-size: 16px;
+    color: #000000;
+    margin-bottom: 30px;
+}
+.fpara{
+  display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+    margin-bottom: 30px;
+}
+.connect{
+    font-size: 16px;
+    color: #000000;
+    margin-bottom: 20px;
+}
+.icon2{
+  font-family: 'icomoon' !important;
+    /* speak: none; */
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+}
+.footer{
+  line-height: 2;
+}
+.description{
+  font-size: 14px;
+    color: #888;
+}
